@@ -1,5 +1,5 @@
 #include "common.h"
-#include "chunk.c"
+#include "chunk.h"
 int main(int argc, const char* argv[]) {
 
 	Chunk chunk;
