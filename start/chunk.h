@@ -5,6 +5,7 @@
 
 typedef enum {
   OP_RETURN,
+  OP_CONSTANT,
 } OpCode;
 typedef struct {
 	int count;
@@ -17,4 +18,5 @@ void initChunk(Chunk* chunk);
 void writeChunk(Chunk* chunk, uint8_t byte);
 void freeChunk(Chunk* chunk);
 int addConstant(Chunk* chunk, Value value);
+
 #endif
